@@ -12,4 +12,4 @@ DOMAIN-SUFFIX,*.plex.direct
 DOMAIN-SUFFIX,metadata.provider.plex.tv
 
 #NBA
-DOMAIN-SUFFIX,lpnba.akamaized.net
+#DOMAIN-SUFFIX,lpnba.akamaized.net
